@@ -1,0 +1,1323 @@
+/* --- Estilo "Dark Mode" Moderno (Revisto) --- */
+
+.root {
+    -fx-font-family: 'Helvetica', 'Arial', sans-serif;
+    -fx-background-color: #2B2B2B;
+    -fx-text-base-color: #BBBBBB;
+    -fx-font-size: 14px;
+}
+
+/* --- Sidebar (Menu Lateral) --- */
+.sidebar {
+    -fx-background-color: #3C3F41;
+    -fx-padding: 20px 10px;
+    -fx-spacing: 4px;
+}
+
+.sidebar-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #FFFFFF;
+    -fx-padding: 0 0 10px 10px;
+}
+
+.sidebar-section-title {
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #CCCCCC;
+    -fx-padding: 20px 0 5px 10px;
+    -fx-text-transform: uppercase;
+    -fx-border-color: #4F5254 transparent transparent transparent;
+    -fx-border-width: 1px;
+}
+
+.sidebar-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: -fx-text-base-color;
+    -fx-font-size: 14px;
+    -fx-padding: 8px 15px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-font-weight: 500;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #4A4A4A;
+    -fx-text-fill: #FFFFFF;
+}
+
+.sidebar-button:selected {
+    -fx-background-color: #0D6EFD;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: 600;
+}
+
+/* --- Área de Conteúdo Central --- */
+.content-pane {
+    -fx-background-color: #2B2B2B;
+}
+
+.content-pane .scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+}
+
+/* --- Barra de Status Inferior --- */
+.statusbar {
+    -fx-background-color: #3C3F41;
+    -fx-padding: 10px 25px;
+    -fx-border-color: #454545 transparent transparent transparent;
+    -fx-border-width: 1px;
+}
+
+.statusbar Label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #999999;
+}
+
+
+/* --- Global Status Header (CORRIGIDO) --- */
+.global-status-header {
+    -fx-background-color: #2B2B2B;
+    -fx-border-color: transparent transparent #454545 transparent;
+    -fx-border-width: 1px;
+    -fx-padding: 10px 25px; /* Alinhar com o padding do .view-container */
+}
+
+/* Estilo para o título principal "Status:" */
+.status-header-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Estilo default das labels no header */
+.global-status-header Label {
+    -fx-text-fill: -fx-text-base-color;
+    -fx-font-size: 13px;
+}
+
+/* Estilo para "NOT-RUN" (Vermelho) - como na consola */
+.status-not-run {
+    -fx-font-weight: 700;
+    -fx-text-fill: #E57373; /* Vermelho suave */
+    -fx-background-color: #4A2E2E; /* Fundo vermelho escuro */
+    -fx-padding: 2px 6px;
+    -fx-background-radius: 4px;
+}
+
+/* Estilo para "RUN" (Verde) - como na consola */
+.status-run {
+    -fx-font-weight: 700;
+    -fx-text-fill: #81C784; /* Verde suave */
+    -fx-background-color: #314A32; /* Fundo verde escuro */
+    -fx-padding: 2px 6px;
+    -fx-background-radius: 4px;
+}
+
+
+/* --- ESTILOS DO DASHBOARD E SUB-ECRÃS (Sem alteração) --- */
+
+.dashboard-menu {
+    -fx-background-color: #2B2B2B;
+}
+
+.dashboard-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #FFFFFF;
+    -fx-padding-bottom: 5px;
+}
+
+.dashboard-stats {
+    -fx-font-size: 16px;
+    -fx-text-fill: #AAAAAA;
+    -fx-padding-bottom: 20px;
+}
+
+/* .dashboard-section-title { */
+/* Este .section-title será usado em vez do .dashboard-section-title */
+/* } */
+
+.view-container {
+    -fx-background-color: #2B2B2B;
+    -fx-padding: 25px;
+    -fx-spacing: 20px;
+}
+
+.view-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #FFFFFF;
+}
+
+.view-subtitle {
+    -fx-font-size: 16px;
+    -fx-text-fill: #AAAAAA;
+    -fx-padding-bottom: 10px;
+}
+
+.input-group {
+    -fx-spacing: 5px;
+}
+
+.input-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+    -fx-text-fill: #CCCCCC;
+}
+
+.text-field, .combo-box {
+    -fx-background-color: #45494A;
+    -fx-text-fill: #E0E0E0;
+    -fx-font-size: 15px;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-pref-height: 40px;
+    -fx-max-width: 400px;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: #45494A;
+    -fx-text-fill: #E0E0E0;
+}
+.combo-box .list-view {
+    -fx-background-color: #45494A;
+}
+
+.action-button {
+    -fx-background-color: #2E8B57;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+    -fx-padding: 12px 25px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.action-button:hover {
+    -fx-background-color: #3AA969;
+}
+
+.result-area {
+    -fx-background-color: #3C3F41;
+    -fx-border-color: #454545;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-font-family: 'Monospaced', 'Courier New', monospace;
+    -fx-font-size: 14px;
+    -fx-text-fill: #E0E0E0;
+}
+
+.result-area .content {
+    -fx-background-color: #3C3F41;
+}
+
+/* Estilo para a DialogPane (Alertas) */
+.dialog-pane {
+    -fx-background-color: #3C3F41;
+    -fx-border-color: #454545;
+    -fx-border-width: 1px;
+}
+
+.dialog-pane .label {
+    -fx-text-fill: #BBBBBB;
+}
+
+.dialog-pane:header .header-panel {
+    -fx-background-color: #3C3F41;
+}
+
+.dialog-pane:header .header-panel .label {
+    -fx-font-size: 18px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #FFFFFF;
+}
+
+.dialog-pane .button {
+    -fx-background-color: #4B4B4B;
+    -fx-text-fill: #FFFFFF;
+    -fx-cursor: hand;
+}
+
+.dialog-pane .button:hover {
+    -fx-background-color: #555555;
+}
+
+
+/* =================================================================== */
+/* --- ✅ NOVO BLOCO: ESTILOS EM FALTA (COM SCOPE CORRETO) --- */
+/* =================================================================== */
+
+/* Botões Standard e Primários DENTRO da área de conteúdo */
+.view-container .button {
+    -fx-background-color: #4B4B4B; /* Cinza médio */
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+    -fx-padding: 8px 20px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+.view-container .button:hover {
+    -fx-background-color: #555555;
+}
+
+.view-container .button-primary {
+    -fx-background-color: #2E8B57; /* O seu verde do .action-button */
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 8px 20px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+.view-container .button-primary:hover {
+    -fx-background-color: #3AA969;
+}
+
+
+/* --- Labels Específicas --- */
+.view-container .error-label {
+    -fx-text-fill: #E57373; /* Vermelho suave */
+    -fx-font-weight: 500;
+}
+
+.view-container .status-label {
+    -fx-text-fill: #999999; /* Cinza claro */
+    -fx-font-size: 13px;
+}
+
+/* Labels para o GridPane (ex: "Country Code:") */
+.view-container .grid-pane .label {
+    -fx-text-fill: -fx-text-base-color;
+    -fx-font-weight: 500;
+    -fx-padding: 5px 0 0 0; /* Alinha com o centro do text-field */
+}
+
+
+/* --- RadioButton --- */
+.view-container .radio-button {
+    -fx-text-fill: -fx-text-base-color;
+    -fx-padding: 5px 0;
+}
+.view-container .radio-button .radio {
+    -fx-border-width: 2px;
+    -fx-border-color: #BBBBBB;
+    -fx-background-color: transparent;
+    -fx-border-radius: 100%;
+    -fx-padding: 4px;
+}
+.view-container .radio-button:selected .radio .dot {
+    -fx-background-color: #0D6EFD; /* Azul de destaque */
+    -fx-background-insets: 0;
+}
+.view-container .radio-button:hover .radio {
+    -fx-border-color: #FFFFFF;
+}
+.view-container .radio-button .text {
+    -fx-padding: 0 0 0 5px;
+}
+
+
+/* --- Separator --- */
+.view-container .separator .line {
+    -fx-border-color: #454545;
+    -fx-border-width: 1px 0 0 0;
+}
+
+/* .section-title (para os "Step 1", "Step 2"...) */
+.view-container .section-title {
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #888888;
+    -fx-padding: 15px 0 5px 0;
+    -fx-text-transform: uppercase;
+    -fx-border-color: #454545 transparent transparent transparent;
+    -fx-border-width: 1px;
+}
+
+
+/* --- TableView --- */
+.view-container .table-view {
+    -fx-background-color: #3C3F41;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-color: #454545;
+    -fx-selection-bar: #0D6EFD;
+    -fx-selection-bar-text: #FFFFFF;
+}
+
+.view-container .table-view .column-header-background {
+    -fx-background-color: #3C3F41;
+    -fx-border-color: transparent transparent #454545 transparent;
+    -fx-border-width: 2px;
+    -fx-padding: 0;
+}
+.view-container .table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-padding: 10px 8px;
+}
+.view-container .table-view .column-header .label {
+    -fx-text-fill: #CCCCCC;
+    -fx-font-weight: 600;
+    -fx-font-size: 13px;
+    -fx-text-transform: uppercase;
+}
+
+.view-container .table-view .table-cell {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #454545 transparent;
+    -fx-border-width: 1px;
+    -fx-padding: 10px 8px;
+    -fx-text-fill: -fx-text-base-color;
+}
+.view-container .table-view .table-row-cell:hover {
+    -fx-background-color: #4A4A4A;
+}
+.view-container .table-view .table-row-cell:empty {
+    -fx-background-color: #3C3F41;
+    -fx-border-width: 0;
+}
+.view-container .table-view .table-cell:empty {
+    -fx-border-width: 0;
+}
+
+/* ScrollBar (para a tabela) */
+.view-container .table-view .scroll-bar:vertical,
+.view-container .table-view .scroll-bar:horizontal {
+    -fx-background-color: #3C3F41;
+}
+.view-container .table-view .scroll-bar .thumb {
+    -fx-background-color: #555555;
+    -fx-background-radius: 4px;
+}
+.view-container .table-view .scroll-bar .track {
+    -fx-background-color: #3C3F41;
+}
+/* =================================================================== */
+/* --- ✅ BLOCO DE ESTILOS ATUALIZADO (COM SCOPE CORRETO) --- */
+/* =================================================================== */
+
+/* Botões Standard e Primários DENTRO da área de conteúdo */
+.view-container .button {
+    -fx-background-color: #4B4B4B; /* Cinza médio */
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+    -fx-padding: 8px 20px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+.view-container .button:hover {
+    -fx-background-color: #555555;
+}
+
+.view-container .button-primary {
+    -fx-background-color: #2E8B57; /* O seu verde do .action-button */
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 8px 20px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+.view-container .button-primary:hover {
+    -fx-background-color: #3AA969;
+}
+
+/* ✅ NOVO: Garante que os inputs de filtro obedecem ao prefWidth do FXML */
+.view-container .text-field,
+.view-container .combo-box {
+    -fx-background-color: #45494A;
+    -fx-text-fill: #E0E0E0;
+    -fx-font-size: 15px;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-pref-height: 40px;
+    /* max-width removido para permitir que o prefWidth do FXML funcione */
+}
+
+/* --- Labels Específicas --- */
+.view-container .error-label {
+    -fx-text-fill: #E57373; /* Vermelho suave */
+    -fx-font-weight: 500;
+}
+
+.view-container .status-label {
+    -fx-text-fill: #999999; /* Cinza claro */
+    -fx-font-size: 13px;
+}
+
+/* Labels para a nova barra de filtros */
+.filter-bar .label {
+    -fx-text-fill: -fx-text-base-color;
+    -fx-font-weight: 500;
+    -fx-padding: 0 0 5px 0; /* Espaço entre o label e o input */
+}
+
+
+/* --- RadioButton --- */
+.view-container .radio-button {
+    -fx-text-fill: -fx-text-base-color;
+    -fx-padding: 5px 0;
+}
+.view-container .radio-button .radio {
+    -fx-border-width: 2px;
+    -fx-border-color: #BBBBBB;
+    -fx-background-color: transparent;
+    -fx-border-radius: 100%;
+    -fx-padding: 4px;
+}
+.view-container .radio-button:selected .radio .dot {
+    -fx-background-color: #0D6EFD; /* Azul de destaque */
+    -fx-background-insets: 0;
+}
+.view-container .radio-button:hover .radio {
+    -fx-border-color: #FFFFFF;
+}
+.view-container .radio-button .text {
+    -fx-padding: 0 0 0 5px;
+}
+
+
+/* --- Separator --- */
+.view-container .separator .line {
+    -fx-border-color: #454545;
+    -fx-border-width: 1px 0 0 0;
+}
+
+/* .section-title (para os "Step 1", "Step 2"...) */
+.view-container .section-title {
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #888888;
+    -fx-padding: 15px 0 5px 0;
+    -fx-text-transform: uppercase;
+    -fx-border-color: #454545 transparent transparent transparent;
+    -fx-border-width: 1px;
+}
+
+
+/* --- TableView --- */
+.view-container .table-view {
+    -fx-background-color: #3C3F41;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-color: #454545;
+    -fx-selection-bar: #0D6EFD;
+    -fx-selection-bar-text: #FFFFFF;
+}
+
+.view-container .table-view .column-header-background {
+    -fx-background-color: #3C3F41;
+    -fx-border-color: transparent transparent #454545 transparent;
+    -fx-border-width: 2px;
+    -fx-padding: 0;
+}
+/* ✅ CORREÇÃO: Pinta o "retângulo branco" (canto superior direito) */
+.view-container .table-view .column-header-background .filler {
+    -fx-background-color: #3C3F41;
+}
+
+.view-container .table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-padding: 10px 8px;
+}
+.view-container .table-view .column-header .label {
+    -fx-text-fill: #CCCCCC;
+    -fx-font-weight: 600;
+    -fx-font-size: 13px;
+    -fx-text-transform: uppercase;
+}
+
+.view-container .table-view .table-cell {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #454545 transparent;
+    -fx-border-width: 1px;
+    -fx-padding: 10px 8px;
+    -fx-text-fill: -fx-text-base-color;
+}
+.view-container .table-view .table-row-cell:hover {
+    -fx-background-color: #4A4A4A;
+}
+.view-container .table-view .table-row-cell:empty {
+    -fx-background-color: #3C3F41;
+    -fx-border-width: 0;
+}
+.view-container .table-view .table-cell:empty {
+    -fx-border-width: 0;
+}
+
+/* ScrollBar (para a tabela) */
+.view-container .table-view .scroll-bar:vertical,
+.view-container .table-view .scroll-bar:horizontal {
+    -fx-background-color: #3C3F41;
+}
+.view-container .table-view .scroll-bar .thumb {
+    -fx-background-color: #555555;
+    -fx-background-radius: 4px;
+}
+.view-container .table-view .scroll-bar .track {
+    -fx-background-color: #3C3F41;
+}
+/* --- Notification Pop-up Styles --- */
+
+/* O container não deve bloquear cliques do rato quando está vazio */
+.notification-container {
+    -fx-pick-on-bounds: false;
+}
+
+/* Estilo base para todas as notificações */
+.notification-label {
+    -fx-padding: 12px 18px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0.3, 0, 2);
+    -fx-max-width: 350px; /* Limita a largura */
+    -fx-wrap-text: true;  /* Permite quebra de linha */
+}
+
+/* Verde para sucesso */
+.notification-success {
+    -fx-background-color: #28a745; /* Um verde limpo */
+    -fx-border-color: #218838;
+    -fx-border-width: 1px;
+}
+
+/* Vermelho para erro */
+.notification-error {
+    -fx-background-color: #dc3545; /* Um vermelho limpo */
+    -fx-border-color: #c82333;
+    -fx-border-width: 1px;
+}
+
+/* Azul/Cinzento para informação (se precisares) */
+.notification-info {
+    -fx-background-color: #17a2b8;
+    -fx-border-color: #138496;
+    -fx-border-width: 1px;
+}
+/* --- Dashboard Simples (Correções) --- */
+
+/* --- Dashboard Simples (Correções) --- */
+
+/* Corrige o título que mal se vê */
+.dashboard-section-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    /* ✅ MUDANÇA: Cor do texto para cinza claro (lê-se bem em fundos escuros) */
+    -fx-text-fill: #E0E0E0;
+    -fx-padding-bottom: 5px;
+}
+
+/* Estilo para o bloco de estatísticas (para ficar "limpo") */
+.dashboard-stats {
+    -fx-font-size: 14px;
+    /* ✅ MUDANÇA: Cor do texto para quase branco */
+    -fx-text-fill: #FAFAFA;
+    -fx-line-spacing: 8px; /* Dá espaço entre as linhas */
+
+    /* A LINHA MAIS IMPORTANTE para o alinhamento com \t */
+    -fx-font-family: "Monospaced";
+
+    /* Fundo e borda removidos, como pediste */
+}
+/* Exemplo de estilos que devem existir no style.css */
+
+/* Define o fundo escuro para o SplitPane */
+.split-pane-content {
+    -fx-background-color: #333333; /* Cor principal de fundo escuro */
+}
+
+/* Define o fundo para os painéis internos dentro do SplitPane */
+.view-content-panel {
+    -fx-background-color: #3c3f41; /* Cor ligeiramente diferente ou igual ao split-pane-content */
+}
+
+/* --- FUNDOS DE TEMA (Para garantir que as classes do FXML funcionam) --- */
+
+/* Fundo da Janela Principal e do SplitPane */
+.view-container, .split-pane-content, .view-content-panel {
+    /* Define o fundo escuro (ex: cinza chumbo) */
+    -fx-background-color: #3C3F41;
+}
+
+/* Define a cor padrão do texto (Light Grey / White) para toda a aplicação */
+/* Isso é aplicado a todos os descendentes do container */
+.view-container {
+    -fx-text-fill: #BBBBBB; /* Cinza claro para o texto normal */
+}
+
+/* --- REGRAS DE ALTO CONTRASTE --- */
+
+/* 1. Labels e Textos Estáticos */
+/* Garante que todos os Labels usam a cor clara */
+.label {
+    -fx-text-fill: #BBBBBB;
+}
+
+/* 2. Botões (Geralmente precisam de uma cor mais forte) */
+.button {
+    -fx-text-fill: #D8D8D8; /* Branco ligeiramente mais claro */
+}
+
+/* 3. Campos de Texto e Áreas de Texto (O mais crítico) */
+/* Assegura que o texto digitado e os resultados na TextArea sejam claros */
+.text-field, .text-area, .combo-box {
+    -fx-text-fill: #EAEAEA; /* Branco quase puro para legibilidade */
+    -fx-control-inner-background: #4C5052; /* Fundo dos campos ligeiramente mais escuro que o painel */
+}
+
+/* Assegura que o texto digitado no TextArea (como os resultados) seja claro */
+.text-area .content {
+    -fx-fill: #EAEAEA;
+    -fx-background-color: #4C5052;
+}
+
+/* Títulos de Vistas */
+.view-title {
+    -fx-text-fill: #A9B7C6; /* Azul claro ou cinza claro para títulos */
+    -fx-font-size: 1.5em;
+    -fx-font-weight: bold;
+}
+/* --- FUNDOS GERAIS E LAYOUT --- */
+
+/* Fundo da Janela Principal e dos Painéis de Conteúdo */
+.view-container, .split-pane-content, .view-content-panel {
+    -fx-background-color: #3C3F41; /* Fundo escuro */
+    -fx-text-fill: #BBBBBB; /* Cor base do texto */
+}
+
+/* --- CORREÇÃO DO SPLITPANE (Remoção da Barra Branca) --- */
+
+.split-pane-divider {
+    -fx-background-color: #3C3F41;
+    -fx-border-color: #3C3F41;
+}
+
+/* --- ESTILOS DE INPUTS E TEXTO --- */
+
+/* 1. Labels e Textos Estáticos */
+.label {
+    -fx-text-fill: #BBBBBB; /* Garante que os rótulos são claros */
+}
+
+/* 2. Campos de Texto e Áreas de Texto (O mais crítico) */
+.text-field, .text-area, .combo-box {
+    -fx-control-inner-background: #4C5052; /* Fundo dos campos escuro */
+    -fx-border-color: #555555;
+    -fx-border-radius: 3px;
+    -fx-text-fill: #EAEAEA; /* Texto digitado: Branco puro para alta legibilidade */
+}
+
+/* 3. CORREÇÃO DOS PLACEHOLDERS */
+.text-field, .text-area {
+    -fx-prompt-text-fill: #999999; /* Placeholder em cinza claro para contraste */
+}
+
+
+/* --- BOTÕES E CONTROLES DE AÇÃO --- */
+
+/* OTIMIZAÇÃO: Removemos -fx-background-color e -fx-border-color do seletor genérico .button
+   Isto PRESERVA o design e os efeitos hover da barra lateral. */
+.button {
+    -fx-text-fill: #D8D8D8; /* Apenas forçamos a cor do texto para ser clara */
+    /* Removemos fundos/bordas genéricas para evitar conflitos com a barra lateral */
+}
+
+/* Cores Primárias (Regra de destaque que deve ser explícita) */
+.button-primary {
+    -fx-background-color: #4A86C8;
+    -fx-text-fill: white;
+}
+
+/* --- TÍTULOS E STATUS --- */
+
+.view-title {
+    -fx-text-fill: #A9B7C6;
+    -fx-font-size: 1.5em;
+    -fx-font-weight: bold;
+}
+
+.status-label-error {
+    -fx-text-fill: #FF6B6B;
+}
+
+.status-label-success {
+    -fx-text-fill: #7CC887;
+}
+
+/* Fundo da TextArea de Resultados */
+.result-area .content {
+    -fx-fill: #EAEAEA;
+    -fx-background-color: #4C5052;
+}
+/* --- Melhorias na Tabela (Resolve 'Tabela Horrível') --- */
+
+/* Cabeçalho da Tabela */
+.table-view .column-header-background {
+    -fx-background-color: #34495e; /* Azul escuro */
+}
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+/* Alinhamento e espaçamento das células */
+.table-view .table-cell {
+    -fx-alignment: CENTER-LEFT;
+    -fx-padding: 0.5em 0.5em 0.5em 0.5em;
+}
+/* Cor de fundo para linhas alternadas (opcional) */
+.table-row-cell:odd {
+    -fx-background-color: #f4f6f7; /* Cinzento claro */
+}
+
+
+/* --- Botão Verde Bonito (Resolve 'Botão Deve ser Verde') --- */
+
+.run-button {
+    -fx-background-color: #2ecc71; /* Verde esmeralda brilhante */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 8px 16px;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+/* Efeito hover */
+.run-button:hover {
+    -fx-background-color: #27ae60; /* Verde escuro no hover */
+}
+
+
+/* --- TextArea para Output de Simulação (Melhora a leitura da tabela de output) --- */
+
+.result-text-area {
+    -fx-font-family: "Monospaced", "Courier New", monospace; /* Usa fonte mono-espaçada para alinhamento de colunas */
+    -fx-font-size: 11px;
+    -fx-text-fill: #1c2833; /* Texto preto/cinzento escuro */
+}
+/* No seu ficheiro src/main/resources/style.css */
+
+/* --- CORREÇÃO DA TABELA (Legibilidade) --- */
+.table-view .table-cell {
+    /* Força o texto para uma cor escura para contraste contra o fundo claro da linha */
+    -fx-text-fill: #1c2833;
+    -fx-alignment: CENTER-LEFT;
+    -fx-padding: 0.5em 0.5em 0.5em 0.5em;
+}
+
+/* --- Botão Selecionar Todos (Visibilidade Melhorada) --- */
+/* (Se a cor anterior era cinza ou branca, esta cor azul vai resolver o problema) */
+.select-all-button {
+    -fx-background-color: #3498db; /* Azul Brilhante */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 8px 16px;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+.select-all-button:hover {
+    -fx-background-color: #2980b9;
+}
+/* --- Regras Finais de Legibilidade na Tabela --- */
+
+/* Resolve o problema de "letra cinza no quadro cinza" forçando o texto a ser preto */
+.table-view .table-cell {
+    -fx-text-fill: #1c2833; /* Força o texto para preto/cinzento escuro */
+    -fx-alignment: CENTER-LEFT;
+    -fx-padding: 0.5em 0.5em 0.5em 0.5em;
+}
+
+/* Regra para o botão de Selecionar Todos (para visibilidade) */
+.select-all-button {
+    -fx-background-color: #3498db; /* Azul Brilhante */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 8px 16px;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+.select-all-button:hover {
+    -fx-background-color: #2980b9;
+}
+/* No seu ficheiro src/main/resources/style.css */
+
+/* --- AJUSTES FINAIS DE COR E SELEÇÃO --- */
+
+/* 1. CORREÇÃO DA COR DO TEXTO NA TABELA (Garante o preto em todos os estados) */
+.table-view .table-cell {
+    /* Força o texto para ser preto em células normais */
+    -fx-text-fill: #000000;
+    -fx-font-weight: normal;
+    -fx-alignment: CENTER-LEFT;
+    -fx-padding: 0.5em 0.5em 0.5em 0.5em;
+}
+
+/* 2. FORÇA O TEXTO A SER PRETO NAS CÉLULAS SELECIONADAS (Ignora a cor padrão do sistema) */
+.table-view .table-row-cell:selected .table-cell {
+    -fx-text-fill: #000000;
+}
+
+/* 3. ALTERA A COR DE FUNDO DA LINHA SELECIONADA PARA UM AZUL CLARO (Melhor contraste) */
+.table-view .table-row-cell:selected {
+    -fx-background-color: #ADD8E6;
+}
+
+/* 4. TAREFA (RESULTADO DA SIMULAÇÃO): Garante a fonte monoespaçada e texto escuro */
+.result-text-area {
+    -fx-font-family: "Monospaced", "Courier New", monospace;
+    -fx-font-size: 12px; /* Ligeiramente maior para leitura */
+    -fx-text-fill: #000000;
+}
+/* Aumenta a especificidade para garantir o fundo (Resolve problema de cinza no cinza na TextArea) */
+.result-text-area .content {
+    -fx-control-inner-background: #ffffff;
+    -fx-text-fill: #000000;
+}
+
+/* ... (Mantenha as regras para run-button e select-all-button para manter as cores) ... */
+
+/* TextArea para alinhamento (Monospaced Font) */
+.result-text-area {
+    -fx-font-family: "Monospaced", "Courier New", monospace;
+    -fx-font-size: 11px;
+    -fx-text-fill: #1c2833;
+}
+/* Estilo para os botões de execução das queries BDDAD */
+.query-button {
+    -fx-background-color: #3498db; /* Azul */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+}
+.query-button:hover {
+    -fx-background-color: #2980b9;
+}/* --- DARK THEME STYLING for USEI10 --- */
+
+.background-pane {
+    -fx-background-color: #212121; /* Fundo Cinza Escuro */
+}
+
+/* Regra geral para texto: Branco/Cinza Claro em todos os rótulos e headers */
+.label, .text-field, .titled-pane .title .text, .table-view .column-header .label {
+    -fx-text-fill: #E0E0E0;
+}
+.header-label {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #BBDEFB; /* Azul Claro */
+}
+
+.subheader-label, .status-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #BDBDBD; /* Cinza claro */
+}
+
+/* Input Fields (para ver a letra branca) */
+.text-field {
+    -fx-background-color: #424242;
+    -fx-text-fill: #E0E0E0; /* Texto do input: Branco */
+    -fx-prompt-text-fill: #BDBDBD;
+}
+
+
+/* --- ESTILO CARD (Ambos os lados são cards) --- */
+.card {
+    -fx-background-color: #303030; /* Fundo dos cartões */
+    -fx-background-radius: 8px;
+    -fx-border-color: #424242;
+    -fx-border-radius: 8px;
+    -fx-padding: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 10, 0.0, 0, 2);
+}
+
+/* --- ESTILO BOTÃO --- */
+.primary-button {
+    -fx-background-color: #42A5F5;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+}
+
+/* --- ESTILO SUMMARY --- */
+.total-stations-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #81C784; /* Verde Claro */
+}
+
+.country-progress-bar .bar {
+    -fx-background-color: linear-gradient(to right, #4CAF50, #1B5E20);
+    -fx-background-insets: 0;
+}
+
+
+/* --- ESTILO TABLEVIEW (Board da Direita) --- */
+.results-table {
+    -fx-background-color: #303030;
+    -fx-border-color: #424242;
+    -fx-border-radius: 5px;
+    -fx-padding: 0;
+}
+
+.results-table .column-header-background {
+    -fx-background-color: #424242;
+}
+
+.table-row-cell {
+    -fx-background-color: #303030;
+    -fx-text-fill: #E0E0E0; /* Texto das células: Branco */
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #383838;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #1A73E8;
+    -fx-text-fill: white;
+}
+/* ----------------------------------------------------- */
+/* TEMA ESCURO BASE (Fundo Preto, Letra Branca) */
+/* ----------------------------------------------------- */
+
+#simulationOutputArea {
+    /* Fundo da área de edição */
+    -fx-control-inner-background: #1e1e1e;
+
+    /* Cor do texto geral (Default) */
+    -fx-text-fill: #FFFFFF;
+
+    /* Cor de seleção */
+    -fx-highlight-fill: #4CAF50;
+}
+
+/* Garante que o texto DENTRO do campo de conteúdo também é branco */
+#simulationOutputArea .content {
+    -fx-text-fill: #FFFFFF;
+}
+
+/* ----------------------------------------------------- */
+/* SELETORES GENÉRICOS DE BACKUP */
+/* ----------------------------------------------------- */
+
+.text-area {
+    -fx-control-inner-background: #1e1e1e;
+    -fx-text-fill: #FFFFFF;
+}
+
+.text-area .content {
+    -fx-text-fill: #FFFFFF;
+}
+/* ... (Seção anterior do CSS) ... */
+
+/* --- ESTILO TABLEVIEW (Board da Direita) --- */
+.results-table {
+    -fx-background-color: #303030;
+    -fx-border-color: #424242;
+    -fx-border-radius: 5px;
+    -fx-padding: 0;
+}
+
+.results-table .column-header-background {
+    -fx-background-color: #424242;
+}
+
+.table-row-cell {
+    -fx-background-color: #303030;
+    -fx-text-fill: #E0E0E0; /* Texto das células: Branco (Default para linhas) */
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #383838;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #1A73E8;
+    -fx-text-fill: white;
+}
+
+/* CORREÇÃO 3: Força a cor do texto das células da tabela para branco/claro (preto no preto) */
+.results-table .table-cell {
+    -fx-text-fill: #E0E0E0;
+}
+/* --- DARK THEME STYLING for USEI10 --- */
+
+.background-pane {
+    -fx-background-color: #212121; /* Fundo Cinza Escuro */
+}
+
+/* Regra geral para texto: Branco/Cinza Claro em todos os rótulos e headers */
+.label, .text-field, .titled-pane .title .text, .table-view .column-header .label {
+    -fx-text-fill: #E0E0E0;
+}
+.header-label {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #BBDEFB; /* Azul Claro */
+}
+
+.subheader-label, .status-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #BDBDBD; /* Cinza claro */
+}
+
+/* Input Fields */
+.text-field {
+    -fx-background-color: #424242;
+    -fx-text-fill: #E0E0E0; /* Texto do input: Branco */
+    -fx-prompt-text-fill: #BDBDBD;
+}
+
+
+/* --- ESTILO CARD --- */
+.card {
+    -fx-background-color: #303030; /* Fundo dos cartões */
+    -fx-background-radius: 8px;
+    -fx-border-color: #424242;
+    -fx-border-radius: 8px;
+    -fx-padding: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 10, 0.0, 0, 2);
+}
+
+/* --- ESTILO BOTÃO --- */
+.primary-button {
+    -fx-background-color: #42A5F5;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+}
+
+/* --- ESTILO SUMMARY (Left Panel) --- */
+.total-stations-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #81C784; /* Verde Claro */
+}
+
+.country-progress-bar .bar {
+    -fx-background-color: linear-gradient(to right, #4CAF50, #1B5E20);
+    -fx-background-insets: 0;
+}
+
+
+/* --- ESTILO TABLEVIEW (Right Panel) --- */
+.results-table {
+    -fx-background-color: #303030;
+    -fx-border-color: #424242;
+    -fx-border-radius: 5px;
+    -fx-padding: 0;
+}
+
+.results-table .column-header-background {
+    -fx-background-color: #424242;
+}
+
+.table-row-cell {
+    -fx-background-color: #303030;
+    -fx-text-fill: #E0E0E0; /* Texto das células: Branco/Claro (Resolve Preto no Preto) */
+}
+.table-row-cell .table-cell {
+    -fx-text-fill: #E0E0E0; /* Força a cor do texto para branco em todas as células */
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #383838;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #1A73E8;
+    -fx-text-fill: white;
+}
+
+/* ----------------------------------------------------- */
+/* ✅ CORREÇÃO FINAL: ESTILO SIMPLIFICADO DE PAGINATION (Só Setas) */
+/* ----------------------------------------------------- */
+
+.pagination {
+    -fx-background-color: #303030; /* Cor do fundo da Pagination */
+    -fx-page-information-visible: false; /* Esconde o texto "1 of N" */
+}
+
+/* Esconde os indicadores numéricos (bolhas/botões) */
+.pagination .page-indicator {
+    -fx-pref-width: 0;
+    -fx-pref-height: 0;
+    -fx-min-width: 0;
+    -fx-min-height: 0;
+    -fx-padding: 0;
+    -fx-opacity: 0;
+    -fx-hgrow: NEVER;
+}
+
+/* Estiliza os botões de Navegação (Setas) para se integrarem no tema */
+.pagination .control-box .arrow-button {
+    -fx-background-color: #424242; /* Fundo do botão: Cinzento escuro */
+    -fx-background-radius: 5px;
+    -fx-padding: 8px 12px; /* Aumenta o tamanho do botão */
+    -fx-cursor: hand;
+}
+.pagination .control-box .arrow-button:hover {
+    -fx-background-color: #555555; /* Efeito hover */
+}
+
+/* Garante que a seta é branca */
+.pagination .control-box .arrow-button .arrow {
+    -fx-background-color: #E0E0E0;
+    -fx-shape: "M 0,0 H 1 L 5,3 L 1,6 H 0 L 4,3 Z"; /* Garante uma forma visível */
+}
+/* ==================================================================
+   STYLE.CSS - DARK MODE INTELIGENTE
+   (Não toca no Menu Lateral)
+   ================================================================== */
+
+/* 1. TEMA GLOBAL ESCURO */
+.root {
+    -fx-background-color: #1e1e1e;
+    -fx-base: #1e1e1e;
+    -fx-control-inner-background: #1e1e1e;
+    -fx-control-inner-background-alt: #2b2b2b;
+    -fx-faint-focus-color: transparent;
+    /* Texto branco por defeito */
+    -fx-text-background-color: white;
+    -fx-text-fill: white;
+}
+
+/* Aplica cor branca a labels genéricas, mas respeita se o menu tiver cor própria */
+.label {
+    -fx-text-fill: white;
+}
+
+/* 2. BOTÕES GERAIS (A CORREÇÃO ESTÁ AQUI) */
+/* Aplica estilo escuro apenas a botões que NÃO SÃO do menu (.sidebar-button) */
+.button:not(.sidebar-button) {
+    -fx-background-color: #444;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+    -fx-border-color: #555;
+    -fx-border-radius: 4;
+}
+
+.button:not(.sidebar-button):hover {
+    -fx-background-color: #555;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 5, 0, 0, 1);
+}
+
+.button:not(.sidebar-button):pressed {
+    -fx-background-color: #666;
+}
+
+.button:not(.sidebar-button):disabled {
+    -fx-opacity: 0.4;
+    -fx-background-color: #333;
+}
+
+/* 3. INPUTS (TextField, ComboBox, DatePicker) */
+.text-field, .combo-box, .date-picker, .text-area {
+    -fx-background-color: #333333;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #888888;
+    -fx-border-color: #555555;
+    -fx-border-radius: 3;
+}
+
+.text-field:focused, .combo-box:focused, .date-picker:focused {
+    -fx-border-color: #4CAF50; /* Verde ao focar */
+    -fx-background-color: #383838;
+}
+
+/* Dropdown das ComboBox */
+.combo-box .list-cell, .combo-box-popup .list-view {
+    -fx-background-color: #333333;
+    -fx-text-fill: white;
+}
+.combo-box .list-cell:hover {
+    -fx-background-color: #444;
+}
+
+/* 4. TABELAS (TableView) */
+.table-view {
+    -fx-background-color: #252525;
+    -fx-control-inner-background: #252525;
+    -fx-table-cell-border-color: transparent; /* Remove linhas brancas */
+    -fx-padding: 5;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #1e1e1e;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: #444;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #ffa500; /* Laranja no cabeçalho */
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: #252525;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: #333;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #2a2a2a; /* Zebra striping */
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #005fcc; /* Azul na seleção */
+    -fx-background-insets: 0;
+}
+.table-row-cell:selected .text {
+    -fx-fill: white;
+}
+
+/* 5. LISTAS (ListView) - Usado nos vagões */
+.list-view {
+    -fx-background-color: #2b2b2b;
+    -fx-control-inner-background: #2b2b2b;
+}
+.list-cell {
+    -fx-text-fill: white;
+    -fx-padding: 5 10 5 10;
+}
+.list-cell:even {
+    -fx-background-color: #2b2b2b;
+}
+.list-cell:odd {
+    -fx-background-color: #303030;
+}
+.list-cell:filled:selected:focused, .list-cell:filled:selected {
+    -fx-background-color: #005fcc;
+    -fx-text-fill: white;
+}
+
+/* 6. SCROLLBARS (Discretas) */
+.scroll-bar:horizontal, .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+.scroll-bar .thumb {
+    -fx-background-color: #555;
+    -fx-background-radius: 5em;
+}
+.scroll-bar .track {
+    -fx-background-color: transparent;
+}
